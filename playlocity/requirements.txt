@@ -1,0 +1,9 @@
+# Scraping Framework
+scrapy
+
+# For JSON parsing and Regex (Built-in but good for reference)
+json
+re
+
+# Optional: For better request handling
+urllib3

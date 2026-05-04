@@ -1,0 +1,8 @@
+[project]
+name = "playlocity"
+version = "0.1.0"
+description = "Add your description here"
+requires-python = ">=3.12"
+dependencies = [
+    "scrapy>=2.15.1",
+]
